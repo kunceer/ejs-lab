@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+</head>
+<body>
+  <%- include('./partials/nav') %>
+  <h1>Full Menu</h1>
+  <% const categories = ['Mains','Desserts','Sides'] %>
+  <% categories.forEach(category=>{%>
+    <h2><%= category %></h2>
+    <% menu.forEach(item=>{ %>
+    <% if(item.category === category.toLowerCase()){%>
+      <p>Name : <%= item.name %></p>
+      <p>Price :<%= item.price %></p>
+      <p>Rating :<%= item.rating %></p>
+      <p>Details :<%= item.details %></p>
+      <hr>
+
+    <%}%>
+    
+   <% })%>
+   <hr>
+    <hr>
+ <% })%>
+ 
+ 
+</body>
+</html>
